@@ -5,5 +5,6 @@ Welcome to the abamigos wiki!
 
 * *Jimmy tapias
 * *Samira martinez
-1. 1. Ptopuestas
-
+ Ptopuestas
+¿por que los barrios botamos las basuras en la calles?
+alguna persona le va pereca llevar la basura a las canecas o porque van apresurados
