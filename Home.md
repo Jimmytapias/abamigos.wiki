@@ -6,6 +6,10 @@ WELCOME TO THE ABAMIGOS WILKI
 
 * JIMMY TAPIAS
 * SAMIRA MARTINEZ 
+
+
+
+
  PROPUESTAS
 
 ¿por que los barrios botamos las basuras en la calles?
