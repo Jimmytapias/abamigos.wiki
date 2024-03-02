@@ -2,7 +2,7 @@
 WELCOME TO THE ABAMIGOS WILKI 
 ![](https://github.com/Jimmytapias/abamigos/blob/main/MMM.png)
 
-## ## Integrantes:
+ Integrantes:
 
 * JIMMY TAPIAS
 * SAMIRA MARTINEZ 
@@ -12,5 +12,5 @@ WELCOME TO THE ABAMIGOS WILKI
 
  PROPUESTAS
 
-¿por que los barrios botamos las basuras en la calles?
-alguna persona le va pereza llevar la basura a las canecas o porque van apresurado
+¿Por que los barrios votamos las basuras en la calles?
+Alguna persona le va pereza llevar la basura a las canecas o porque van apresurado
